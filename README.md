@@ -1,42 +1,56 @@
-# Gang of Four Design Patterns
+# Design Patterns in Java
 
-- ## Introduction
+Simple Java examples of 17 common design patterns. Each pattern has its own folder with a small runnable example and an `Output.png` showing what it prints.
 
-Design patterns are the best formalized practices a programmer can use to
-solve common problems when designing an application or system.
+## Patterns
 
-Design patterns can speed up the development process by providing tested, proven
-development paradigms.
+**Creational**
 
-Reusing design patterns help prevent subtle issues that cause major
-problems, and it also improves code readability for coders and architects who
-are familiar with the patterns.
+| Pattern | Idea | Example in this repo |
+|---|---|---|
+| Abstract Factory | Create families of related objects without naming their classes | Normal and color versions of Jungle Book characters |
+| Factory | Let one class decide which object to create | A shape factory that returns circles or rectangles |
+| Prototype | Make new objects by copying existing ones | A cache of animals that hands out clones |
+| Singleton | Allow only one instance of a class | A single shared logger |
 
-# Widely used Design Patterns implemented in Java
+**Structural**
 
-- ## Creational Design Patterns
+| Pattern | Idea | Example in this repo |
+|---|---|---|
+| Adapter | Make two incompatible interfaces work together | A news channel using a weather service through an adapter |
+| Composite | Treat a group of objects like a single object | A company org chart of employees |
+| DAO | Keep data access separate from business logic | Saving and loading circles through a DAO |
+| Decorator | Add behavior to an object at run time | Adding solid or dotted borders to shapes |
+| Facade | Give a simple front to a complex system | A repair shop that fixes Android phones and iPhones |
+| Proxy | Put a stand in object in front of the real one | An account proxy that passes deposits and withdrawals to the real account |
 
-> **Abstract Factory:** Allows the creation of objects without specifying their concrete type.
-> > **Factory:** Creates objects without specifying the exact class to create.
-> > > **Prototype:** Creates a new object from an existing object.
-> > > > **Singleton:** Ensures only one instance of an object is created.
+**Behavioral**
 
-- ## Structural Design Patterns
+| Pattern | Idea | Example in this repo |
+|---|---|---|
+| Front Controller | Send every request through one handler | Routing student and faculty pages |
+| Intercepting Filter | Run filters like logging and authentication before a request is handled | An auth filter and a log filter in a chain |
+| Iterator | Walk through a collection without exposing how it is stored | Looping over a name repository |
+| Observer | Notify listeners when something changes | A shape archiver that watches a canvas |
+| Strategy | Swap an algorithm at run time | Sorting in ascending or descending order |
 
-> **Adapter:** Allows for two incompatible classes to work together by wrapping an interface around one of the existing classes.
-> > **Composite:** Takes a group of objects into a single object.
-> > > **DAO:** allows us to isolate the application/business layer from the persistence layer using an abstract API.
-> > > > **Decorator:** Allows for an object’s behavior to be extended dynamically at run time.
-> > > > > **Facade:** Provides a simple interface to a more complex underlying object.
-> > > > > > **Proxy:** Provides an object that acts as a substitute for a real service object used by a client. 
+**Architectural**
 
-- ## Behavior Design Patterns
+| Pattern | Idea | Example in this repo |
+|---|---|---|
+| MVC | Split data, display and control logic | A student model, view and controller |
 
-> **Front Controller:** provides a centralized request handling mechanism to handle all requests by a single handler.
-> > **Interceptor:** Implements a specialized language.
-> > > **Iterator:** Accesses the elements of an object sequentially without exposing its underlying representation.
-> > > > **Observer:** Is a publish/subscribe pattern which allows a number of observer objects to see an event.
-> > > > > **Strategy:** Allows one of a family of algorithms to be selected on-the-fly at run-time.
+## How to run it
 
-- ## Architectural Design Patterns
-> **Model View Controller:** allows separating different responsibilities to different entities.
+Each folder is a Java package, so compile and run from the repo root. For example:
+
+```bash
+javac Strategy/*.java
+java Strategy.Test
+```
+
+The main class is `Test` in most folders and `Main` in Composite, Decorator, Prototype and Singleton. In Adapter it is `NewsChannel`.
+
+## Tech used
+
+Java
