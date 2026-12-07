@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "design-patterns",
+  "compatibility_date": "2026-12-01",
+  "assets": { "not_found_handling": "single-page-application" },
+  "routes": [{ "pattern": "design-patterns.shyammakwana.com", "custom_domain": true }],
+  "observability": { "enabled": true }
+}
